@@ -1,0 +1,30 @@
+====frontend====
+
+cd frontend
+
+npm run dev
+
+
+
+
+
+====backend====
+
+cd backend
+
+venv\Scripts\activate
+
+uvicorn main:app --reload --port 8000
+
+
+
+
+====browser====
+
+http://localhost:5173        ←  website
+http://localhost:8000/docs   ← backend API explorer 
+http://localhost:8000/health ← quick check backend is alive
+
+
+//api for extention
+2cb27c46e22b09f2574b60b70eaf9388ef4c8e858a2044dc39f3d22330a1e1f8

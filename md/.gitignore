@@ -1,0 +1,59 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+
+# Environment files — NEVER commit these
+.env
+backend/.env
+frontend/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# VS Code extension build
+ecocode-vscode/node_modules/
+ecocode-vscode/*.vsix
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Firebase keys — NEVER commit these
+*serviceAccountKey*.json
+*firebase-adminsdk*.json
+Firebase/*.json
+*.json
+!frontend/package.json
+!ecocode-vscode/package.json
+!frontend/package-lock.json
