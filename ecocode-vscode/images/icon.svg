@@ -1,0 +1,49 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="64" cy="64" r="60" fill="#0b1a14"/>
+  <circle cx="64" cy="64" r="60" fill="none" stroke="#faae2b" stroke-width="3"/>
+
+  <!-- Outer ring glow -->
+  <circle cx="64" cy="64" r="54" fill="none" stroke="#234d32" stroke-width="1"/>
+
+  <!-- Circuit lines horizontal -->
+  <line x1="18" y1="64" x2="36" y2="64" stroke="#234d32" stroke-width="2"/>
+  <line x1="92" y1="64" x2="110" y2="64" stroke="#234d32" stroke-width="2"/>
+
+  <!-- Circuit lines vertical -->
+  <line x1="64" y1="18" x2="64" y2="36" stroke="#234d32" stroke-width="2"/>
+  <line x1="64" y1="92" x2="64" y2="110" stroke="#234d32" stroke-width="2"/>
+
+  <!-- Circuit lines diagonal -->
+  <line x1="28" y1="28" x2="40" y2="40" stroke="#234d32" stroke-width="1.5"/>
+  <line x1="88" y1="88" x2="100" y2="100" stroke="#234d32" stroke-width="1.5"/>
+  <line x1="100" y1="28" x2="88" y2="40" stroke="#234d32" stroke-width="1.5"/>
+  <line x1="28" y1="100" x2="40" y2="88" stroke="#234d32" stroke-width="1.5"/>
+
+  <!-- Circuit nodes — amber -->
+  <circle cx="18" cy="64" r="4" fill="#faae2b"/>
+  <circle cx="110" cy="64" r="4" fill="#faae2b"/>
+  <circle cx="64" cy="18" r="4" fill="#faae2b"/>
+  <circle cx="64" cy="110" r="4" fill="#faae2b"/>
+
+  <!-- Circuit nodes — teal -->
+  <circle cx="28" cy="28" r="3" fill="#0a9396"/>
+  <circle cx="100" cy="100" r="3" fill="#0a9396"/>
+  <circle cx="100" cy="28" r="3" fill="#0a9396"/>
+  <circle cx="28" cy="100" r="3" fill="#0a9396"/>
+
+  <!-- Center hexagon -->
+  <path d="M64 36L82 46V66L64 76L46 66V46L64 36Z" fill="#172e1f" stroke="#faae2b" stroke-width="1.5"/>
+
+  <!-- Leaf shape inside hexagon -->
+  <path d="M64 50C64 50 76 52 76 62C76 70 70 74 64 74C64 74 64 66 58 62C53 58 55 50 64 50Z"
+    fill="#27b67a"/>
+  <!-- Leaf vein -->
+  <path d="M64 74C64 74 64 66 60 60" stroke="#0b1a14" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Small spark dots -->
+  <circle cx="44" cy="55" r="2" fill="#faae2b" opacity="0.6"/>
+  <circle cx="84" cy="55" r="2" fill="#faae2b" opacity="0.6"/>
+  <circle cx="44" cy="73" r="2" fill="#0a9396" opacity="0.6"/>
+  <circle cx="84" cy="73" r="2" fill="#0a9396" opacity="0.6"/>
+</svg>

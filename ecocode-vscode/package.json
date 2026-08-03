@@ -1,0 +1,103 @@
+{
+  "name": "ecocode",
+  "displayName": "EcoCode - Green Code Analyzer",
+  "description": "Real-time energy efficiency linting for Python. Detects energy smells, shows CO₂ estimates, and suggests green code alternatives as you write.",
+  "version": "1.0.0",
+  "publisher": "AlaminMohaddis",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Linters", "Other"],
+  "keywords": ["python", "energy", "green", "sustainability", "carbon", "lint", "efficiency"],
+  "icon": "images/icon.png",
+  "activationEvents": [
+    "onLanguage:python"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "ecocode.analyze",
+        "title": "EcoCode: Analyze Current File",
+        "icon": "$(zap)"
+      },
+      {
+        "command": "ecocode.openDashboard",
+        "title": "EcoCode: Open Full Report in Browser"
+      },
+      {
+        "command": "ecocode.configure",
+        "title": "EcoCode: Configure Settings"
+      },
+      {
+        "command": "ecocode.clearDiagnostics",
+        "title": "EcoCode: Clear All Diagnostics"
+      },
+      {
+        "command": "ecocode.copyFix",
+        "title": "EcoCode: Copy Green Fix to Clipboard"
+      }
+    ],
+    "configuration": {
+      "title": "EcoCode",
+      "properties": {
+        "ecocode.apiUrl": {
+          "type": "string",
+          "default": "http://localhost:8000",
+          "description": "EcoCode backend API URL. Use http://localhost:8000 for local development."
+        },
+        "ecocode.apiKey": {
+          "type": "string",
+          "default": "",
+          "description": "EcoCode Extension API Key. Get this from your backend .env EXTENSION_API_KEY value.",
+          "markdownDescription": "EcoCode Extension API Key. Must match `EXTENSION_API_KEY` in your backend `.env` file."
+        },
+        "ecocode.deviceType": {
+          "type": "string",
+          "default": "laptop",
+          "enum": ["laptop", "desktop", "server"],
+          "enumDescriptions": [
+            "Laptop - 35W, PUE 1.0 (default for most developers)",
+            "Desktop - 65W, PUE 1.1",
+            "Server - 200W, PUE 1.5 (for production code)"
+          ],
+          "description": "Device type used to calibrate CO₂ calculation."
+        },
+        "ecocode.analyzeOnSave": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically analyze Python files when saved."
+        },
+        "ecocode.showCO2InStatusBar": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show CO₂ estimate in the VS Code status bar."
+        },
+        "ecocode.webAppUrl": {
+          "type": "string",
+          "default": "http://localhost:5173",
+          "description": "EcoCode web app URL for opening full reports in browser."
+        }
+      }
+    },
+    "menus": {
+      "editor/context": [
+        {
+          "command": "ecocode.analyze",
+          "when": "resourceLangId == python",
+          "group": "ecocode"
+        }
+      ],
+      "editor/title": [
+        {
+          "command": "ecocode.analyze",
+          "when": "resourceLangId == python",
+          "group": "navigation"
+        }
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alaminmohaddis/ecocode"
+  },
+  "license": "MIT"
+}
