@@ -38,7 +38,7 @@ You paste or upload a Python file. EcoCode:
 ---
 
 ## Project Structure
-
+```bash
 ecocode/
 ├── backend/ Python FastAPI backend
 ├── frontend/ React web application
@@ -48,7 +48,7 @@ ecocode/
 ├── ARCHITECTURE.md System architecture reference
 ├── AI_RULES.md Developer contribution guidelines
 └── PLAN.md Sprint development plan
-
+```
 
 
 ---
@@ -68,12 +68,13 @@ ecocode/
 ### Step 2 - Backend environment file
 
 Create a file called `.env` inside the `backend/` folder:
+```bash
 FIREBASE_PROJECT_ID=your-project-id
 FIREBASE_PRIVATE_KEY="-----BEGIN RSA PRIVATE KEY-----\nyour-key\n-----END RSA PRIVATE KEY-----\n"
 FIREBASE_CLIENT_EMAIL=firebase-adminsdk-xxxxx@your-project.iam.gserviceaccount.com
 ALLOWED_ORIGIN=http://localhost:5173
 EXTENSION_API_KEY=paste-a-random-string-here
-
+```
 To generate the `EXTENSION_API_KEY`, run this in any terminal:
 ```bash
 python -c "import secrets; print(secrets.token_hex(32))"
@@ -86,6 +87,7 @@ Only this field needs to be wrapped in double quotes.
 ### Step 3 - Frontend environment file
 
 Create a file called `.env` inside the `frontend/` folder:
+```bash
 VITE_API_URL=http://localhost:8000
 VITE_FIREBASE_API_KEY=your-web-api-key
 VITE_FIREBASE_AUTH_DOMAIN=your-project.firebaseapp.com
@@ -94,7 +96,7 @@ VITE_FIREBASE_STORAGE_BUCKET=your-project.appspot.com
 VITE_FIREBASE_MESSAGING_SENDER_ID=your-sender-id
 VITE_FIREBASE_APP_ID=your-app-id
 VITE_GEMINI_API_KEY=your-gemini-api-key
-
+```
 
 To get a free Gemini API key, visit [aistudio.google.com](https://aistudio.google.com),
 sign in with any Google account, and click **Get API Key**.
@@ -207,11 +209,11 @@ Every code submission passes through four stages:
 
 C = E x I x PUE
 
-C = Carbon in grams of CO2 equivalent
-E = Energy in kWh = (device watts x seconds) / 3,600,000
-I = Grid carbon intensity = 774 gCO2/kWh (Malaysia Peninsular, Suruhanjaya Tenaga 2022)
-PUE = Power Usage Effectiveness
-Laptop: 1.0 | Desktop: 1.1 | Server: 1.5
+- C = Carbon in grams of CO2 equivalent
+- E = Energy in kWh = (device watts x seconds) / 3,600,000
+- I = Grid carbon intensity = 774 gCO2/kWh (Malaysia Peninsular, Suruhanjaya Tenaga 2022)
+- PUE = Power Usage Effectiveness
+- Laptop: 1.0 | Desktop: 1.1 | Server: 1.5
 
 
 ---
